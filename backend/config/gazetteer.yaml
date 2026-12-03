@@ -1,0 +1,36 @@
+# PLACEHOLDER gazetteer with approximate coordinates so the pipeline runs end to end.
+# Owner: Guruyugan Karthik - replace with OpenStreetMap localities and verified police stations.
+# "Rachakonda" is deliberately absent (now Malkajgiri, Dec 2025). Warangal stations still to be verified.
+commissionerates:
+  Hyderabad: {lat: 17.3850, lng: 78.4867, active: true}
+  Cyberabad: {lat: 17.4474, lng: 78.3762, active: true}
+  Warangal:  {lat: 17.9784, lng: 79.5941, active: true}
+  Malkajgiri: {lat: 17.4530, lng: 78.5270, active: false}
+  Future City: {lat: 17.2000, lng: 78.4000, active: false}
+
+localities:
+  - {name: Gachibowli,    aliases: [gachibowli],          lat: 17.4401, lng: 78.3489, police_station: Gachibowli PS,    commissionerate: Cyberabad}
+  - {name: Madhapur,      aliases: [madhapur, hitec city], lat: 17.4483, lng: 78.3915, police_station: Madhapur PS,      commissionerate: Cyberabad}
+  - {name: Kondapur,      aliases: [kondapur],            lat: 17.4600, lng: 78.3640, police_station: Gachibowli PS,    commissionerate: Cyberabad}
+  - {name: Kukatpally,    aliases: [kukatpally, kphb],    lat: 17.4948, lng: 78.3996, police_station: Kukatpally PS,    commissionerate: Cyberabad}
+  - {name: Miyapur,       aliases: [miyapur],             lat: 17.4968, lng: 78.3614, police_station: Miyapur PS,       commissionerate: Cyberabad}
+  - {name: Banjara Hills, aliases: [banjara hills],       lat: 17.4126, lng: 78.4392, police_station: Banjara Hills PS, commissionerate: Hyderabad}
+  - {name: Begumpet,      aliases: [begumpet],            lat: 17.4440, lng: 78.4630, police_station: Begumpet PS,      commissionerate: Hyderabad}
+  - {name: Charminar,     aliases: [charminar],           lat: 17.3616, lng: 78.4747, police_station: Charminar PS,     commissionerate: Hyderabad}
+  - {name: Dhoolpet,      aliases: [dhoolpet, dhulpet],   lat: 17.3780, lng: 78.4620, police_station: Mangalhat PS,     commissionerate: Hyderabad}
+  - {name: Secunderabad,  aliases: [secunderabad],        lat: 17.4399, lng: 78.4983, police_station: Gopalapuram PS,   commissionerate: Hyderabad}
+  - {name: Nampally,      aliases: [nampally],            lat: 17.3920, lng: 78.4690, police_station: Nampally PS,      commissionerate: Hyderabad}
+  - {name: Jubilee Hills, aliases: [jubilee hills],       lat: 17.4325, lng: 78.4073, police_station: Jubilee Hills PS, commissionerate: Hyderabad}
+  - {name: Raidurgam,     aliases: [raidurgam, raidurg],  lat: 17.4296, lng: 78.3754, police_station: Raidurgam PS,     commissionerate: Cyberabad}
+  - {name: Hanamkonda,    aliases: [hanamkonda, hanumakonda], lat: 18.0072, lng: 79.5590, police_station: Hanamkonda PS, commissionerate: Warangal}
+  - {name: Kazipet,       aliases: [kazipet],             lat: 17.9784, lng: 79.4985, police_station: Kazipet PS,       commissionerate: Warangal}
+  - {name: Warangal,      aliases: [warangal],            lat: 17.9689, lng: 79.5941, police_station: Warangal PS,      commissionerate: Warangal}
+
+# Commissionerate-level names (district precision) when no locality matches.
+district_aliases:
+  Hyderabad: [hyderabad]
+  Cyberabad: [cyberabad]
+  Warangal: [warangal]
+
+# Telangana bounding box for validation and the Nominatim fallback.
+telangana_bbox: {min_lat: 15.8, max_lat: 19.95, min_lng: 77.2, max_lng: 81.4}

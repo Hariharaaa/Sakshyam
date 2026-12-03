@@ -1,0 +1,21 @@
+# NCRB-aligned categories. Keywords feed the cheap pre-filter and the rule-based fallback extractor.
+categories:
+  narcotics: [ganja, drugs, narcotic, ndps, mdma, cocaine, heroin, opium, hashish, charas, "drug peddler", "drug racket", eagle]
+  theft_burglary: [theft, burglary, stolen, robbery, "house break", looted]
+  chain_snatching: ["chain snatch", "chain-snatch", snatcher]
+  cybercrime_fraud: [cybercrime, "cyber crime", "cyber fraud", "cyber criminals", "cyber police", fraud, cheated, "part-time job", "digital arrest", "investment scam", phishing, "otp fraud"]
+  assault: [assault, attacked, stabbed, beaten]
+  murder: [murder, killed, "hacked to death", homicide]
+  crimes_against_women: [harassment, stalking, "eve teasing"]
+  organised_crime: ["organised crime", gang, syndicate, racket]
+  other: []
+
+# Protected categories: aggregate official totals only. Articles matching these are DROPPED at ingest/extraction.
+sensitive:
+  pocso: [pocso, "minor girl", "child abuse", "sexual abuse of a child"]
+  domestic_violence: ["domestic violence", dowry, "498a", "harassed by husband", "in-laws"]
+  sexual_offence: [rape, "sexual assault", molest, "gang-rape", "outraging modesty"]
+
+enforcement_words: [seized, seizure, arrested, nabbed, busted, raid, raided, apprehended, "special drive", confiscated, held]
+hedging_words: [allegedly, "viral video", rumour, rumor, unconfirmed, "claims", "reportedly", "social media post"]
+denial_words: [denied, "fake news", "no such incident", clarified, "false claim", debunked, "baseless"]

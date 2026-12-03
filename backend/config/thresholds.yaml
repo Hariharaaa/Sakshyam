@@ -1,0 +1,21 @@
+# Detection and Passport thresholds. Owner of values: Guruyugan Karthik.
+detection:
+  p_value_threshold: 0.01      # Poisson P(X >= observed | lambda) below this -> candidate alert
+  ewma_alpha: 0.3              # weight on the most recent week
+  baseline_weeks: 8            # weeks of history used for the normal level
+  min_lambda: 0.5              # floor so a zero-history area cannot alert on 1 event
+  min_events: 3                # never alert below this weekly count
+merge:
+  similarity_threshold: 0.85   # cosine (embeddings) - placeholder uses token overlap
+  max_days_apart: 2            # ~48 hours
+  max_km_apart: 2.0
+passport:
+  crackdown_enforcement_share: 0.75   # flag when share of enforcement events exceeds this...
+  crackdown_usual_share: 0.5          # ...compared with the usual share
+  coverage_min_articles_per_week: 3   # below this an area is "low data", never "safe"
+  freshness_max_days: 7               # newest supporting report must be younger than this
+privacy:
+  small_count_threshold: 10   # protected views hide counts below this; same as the trust pipeline (confirm with a mentor)
+h3:
+  resolution: 8
+  public_resolution: 6         # public view is coarsened to this resolution

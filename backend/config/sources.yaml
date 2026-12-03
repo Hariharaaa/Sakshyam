@@ -1,0 +1,52 @@
+# Ingestion sources. Any source can fail without stopping the others.
+# source_type: news | official_press_note | official_statistics
+rss:
+  - name: The Hindu - Hyderabad
+    url: https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss
+    source_type: news
+  - name: Telangana Today - Hyderabad
+    url: https://telanganatoday.com/hyderabad/feed
+    source_type: news
+  - name: Siasat - Hyderabad
+    url: https://www.siasat.com/news/hyderabad/feed/   # /hyderabad/feed/ now returns an HTML page
+    source_type: news
+
+google_news:
+  base: https://news.google.com/rss/search
+  params: {hl: en-IN, gl: IN, ceid: "IN:en"}
+  queries:
+    - Hyderabad ganja seized
+    - Cyberabad drugs arrested
+    - Warangal ganja seized
+    - Hyderabad narcotics EAGLE
+    - Gachibowli drugs
+    - Hanamkonda ganja
+
+gdelt:
+  url: https://api.gdeltproject.org/api/v2/doc/doc
+  query: '(ganja OR drugs OR narcotics) (Hyderabad OR Cyberabad OR Warangal) sourcecountry:IN'
+  months_back: 6
+
+# Different names for the same outlet (feeds and Google News disagree). Suffixes like " - Hyderabad" are
+# stripped automatically.
+outlet_aliases:
+  The Siasat Daily: Siasat
+  Siasat Daily: Siasat
+  TOI: Times of India
+  The Times of India: Times of India
+  Deccan Chronicle Online: Deccan Chronicle
+  # GDELT reports website names; map them to the same outlet names the feeds use
+  siasat.com: Siasat
+  thehindu.com: The Hindu
+  deccanchronicle.com: Deccan Chronicle
+  telanganatoday.com: Telangana Today
+  timesofindia.indiatimes.com: Times of India
+  newindianexpress.com: The New Indian Express
+  thehindubusinessline.com: The Hindu BusinessLine
+
+# Outlets treated as credible for the "Reported" evidence label.
+credible_outlets: [The Hindu, Telangana Today, Siasat, Deccan Chronicle, Times of India, The New Indian Express, NewKerala]
+# MADE-UP outlets used only by the labelled mock seed (scripts/seed_mock.py). Applied only to is_mock articles.
+mock_credible_outlets: [MOCK Hyderabad Herald, MOCK Deccan Desk, MOCK Cyberabad Times, MOCK Warangal Weekly]
+# Wire agencies: copies of the same agency story count as ONE independent origin.
+wire_agencies: [PTI, IANS, ANI, UNI]

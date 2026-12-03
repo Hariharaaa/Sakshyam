@@ -1,0 +1,22 @@
+area,from_year,to_year,from_total,to_total,change,percent_change
+Cyberabad,2017,2018,32,45,13,40.6
+Cyberabad,2018,2019,45,61,16,35.6
+Cyberabad,2019,2020,61,58,-3,-4.9
+Cyberabad,2020,2021,58,208,150,258.6
+Cyberabad,2021,2022,208,198,-10,-4.8
+Cyberabad,2022,2023,198,298,100,50.5
+Cyberabad,2023,2024,298,461,163,54.7
+Warangal,2017,2018,30,20,-10,-33.3
+Warangal,2018,2019,20,46,26,130.0
+Warangal,2019,2020,46,39,-7,-15.2
+Warangal,2020,2021,39,99,60,153.8
+Warangal,2021,2022,99,82,-17,-17.2
+Warangal,2022,2023,82,75,-7,-8.5
+Warangal,2023,2024,75,151,76,101.3
+Hyderabad + Railway Police,2017,2018,165,77,-88,-53.3
+Hyderabad + Railway Police,2018,2019,77,126,49,63.6
+Hyderabad + Railway Police,2019,2020,126,107,-19,-15.1
+Hyderabad + Railway Police,2020,2021,107,316,209,195.3
+Hyderabad + Railway Police,2021,2022,316,351,35,11.1
+Hyderabad + Railway Police,2022,2023,351,295,-56,-16.0
+Hyderabad + Railway Police,2023,2024,295,407,112,38.0

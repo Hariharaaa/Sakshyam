@@ -1,0 +1,33 @@
+area,year,personal_use,trafficking,total,status,source,note
+Cyberabad,2017,27,5,32,available,NCRB via India Data Portal (police units),
+Cyberabad,2018,34,11,45,available,NCRB via India Data Portal (police units),
+Cyberabad,2019,55,6,61,available,NCRB via India Data Portal (police units),
+Cyberabad,2020,44,14,58,available,NCRB via India Data Portal (police units),
+Cyberabad,2021,134,74,208,available,NCRB via India Data Portal (police units),
+Cyberabad,2022,129,69,198,available,NCRB via India Data Portal (police units),
+Cyberabad,2023,130,168,298,available,NCRB via Esri India Living Atlas (district layer),2023 from district layer; row mapping tested on 2024 (layer row 'Ranga Reddy')
+Cyberabad,2024,403,58,461,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2017,100,65,165,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2018,28,49,77,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2019,32,94,126,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2020,40,67,107,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2021,100,216,316,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2022,112,239,351,available,NCRB via India Data Portal (police units),
+Hyderabad + Railway Police,2023,132,163,295,available,NCRB via Esri India Living Atlas (district layer),2023 from district layer; row mapping tested on 2024
+Hyderabad + Railway Police,2024,59,348,407,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2017,42,65,107,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2018,6,49,55,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2019,5,94,99,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2020,29,67,96,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2021,58,216,274,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2022,68,239,307,available,NCRB via India Data Portal (police units),
+Hyderabad Commissionerate only,2023,,,,cannot_be_separated,,2023 layer combines it with Railway Police
+Hyderabad Commissionerate only,2024,16,331,347,available,NCRB via India Data Portal (police units),
+Warangal,2017,0,30,30,available,NCRB via India Data Portal (police units),
+Warangal,2018,0,20,20,available,NCRB via India Data Portal (police units),
+Warangal,2019,0,46,46,available,NCRB via India Data Portal (police units),
+Warangal,2020,0,39,39,available,NCRB via India Data Portal (police units),
+Warangal,2021,0,99,99,available,NCRB via India Data Portal (police units),
+Warangal,2022,6,76,82,available,NCRB via India Data Portal (police units),
+Warangal,2023,0,75,75,available,NCRB via Esri India Living Atlas (district layer),2023 from district layer; row mapping tested on 2024
+Warangal,2024,0,151,151,available,NCRB via India Data Portal (police units),

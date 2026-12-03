@@ -1,0 +1,126 @@
+# Sakshyam: DRAFT settings. Narcotics only.
+# NOT the pipeline's config.toml. Its key names were not available, so merge by hand.
+
+status = "draft_not_connected_to_pipeline"
+
+# ---------- Areas ----------
+# official_series: the "area" value in narcotics-data/hybrid/gov_three_areas.csv
+# official_units_*: the NCRB rows added together for that series.
+# 2023 comes from a different (district layer) source; its row mapping is inferred.
+# These are record-keeping units, NOT map boundaries.
+
+[[areas]]
+id = "cyberabad"
+label = "Cyberabad"
+official_series = "Cyberabad"
+official_label = "Cyberabad"
+official_units_police_years = ["Cyberabad Commissionerate"]
+official_units_2023 = ["Ranga Reddy"]
+
+[[areas]]
+id = "warangal"
+label = "Warangal"
+official_series = "Warangal"
+official_label = "Warangal"
+official_units_police_years = ["Warangal Commissionerate"]
+official_units_2023 = ["Warangal"]
+
+[[areas]]
+id = "hyderabad"
+label = "Hyderabad"
+official_series = "Hyderabad + Railway Police"
+official_label = "Hyderabad + Railway Police"
+official_units_police_years = ["Hyderabad Commissionerate", "Railway Police Secunderabad"]
+official_units_2023 = ["Hyderabad"]
+
+# ---------- Official comparison ----------
+# Changing years or areas also means checking the wording below: it describes THIS data.
+[official]
+years = [2022, 2023, 2024]
+marked_years = [2023]           # shown with * (explained in notes)
+news_reason = "Not computed. The Times of India headlines end in March 2022, so they cannot cover full years 2022-2024, and they do not settle the police area."
+notes = [
+    "Counts are registered cases (personal use + trafficking). They do not measure drug use or all drug activity.",
+    "A rise does not show why it happened. Recording and police enforcement can also change the count.",
+    "2023* comes from a different third-party source (an Esri district layer). Its row mapping is inferred from 2024.",
+    "Checked against NCRB: all three areas for 2022; for 2024, the state total and Hyderabad city (347, Commissionerate only).",
+    "Not checked against NCRB: 2023 area figures; 2024 Cyberabad, Warangal and Railway Police.",
+    "State totals for 2022 and 2023 match the Government of India (PIB) release. That does not prove each area figure.",
+    "Both sources are third-party copies. Reuse terms: cleared for every area figure shown here: Hyderabad (including Railway Police Secunderabad), Cyberabad and Warangal (reported by Harishram B, 29 Nov 2026).",
+]
+sources = [
+    { name = "NCRB via India Data Portal (2022, 2024)", url = "https://ckandev.indiadataportal.com/dataset/crime-statistics" },
+    { name = "NCRB via Esri India Living Atlas (2023)", url = "https://livingatlas.esri.in/server1/rest/services/NCRB/District_Wise_SLL_Crimes_2022/MapServer" },
+    { name = "NCRB 2022 district table (check)", url = "https://www.ncrb.mha.gov.in/uploads/files/2-DistrictwiseSLLCrimes20221.xlsx" },
+    { name = "NCRB 2024 Volume I (check)", url = "https://www.ncrb.mha.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf" },
+    { name = "PIB state totals", url = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247659&reg=3&lang=2" },
+]
+
+[area_rules]
+# Real area names that are not counted. Any other unknown name is reported as an error.
+other_values = ["Outside", "Unclear", "Malkajgiri", "Future City"]
+# The word "Hyderabad" alone does not settle the police area.
+bare_hyderabad_means = "Unclear"
+
+# ---------- Crime categories ----------
+[categories]
+all = ["narcotics", "theft_burglary", "chain_snatching", "cybercrime_fraud", "assault",
+       "murder", "crimes_against_women", "organised_crime", "other"]
+enabled = ["narcotics"]
+
+[privacy]
+# Reports in these are dropped completely: no event, headline, link or stored text.
+drop_categories = ["pocso", "domestic_violence", "sexual_offence"]
+store_personal_names = false
+# From the pasted team note: counts 1-9 show as "<10", true zero as 0.
+small_count_threshold = 10
+small_count_mentor_confirmed = false
+
+# ---------- Thresholds (older project plan; not tuned or tested) ----------
+[surge]
+bucket = "week"
+poisson_p_below = 0.01          # candidate alert when p is below this
+use_only_earlier_weeks = true
+# The next three are UNTUNED starting choices (no value in the plan). Team to confirm.
+ewma_weight = 0.3               # weight given to the newest earlier week
+min_history_weeks = 8           # no alert until this many earlier weeks have data
+expected_floor = 0.5            # stops one report after all-zero weeks from alerting
+max_weeks_held_out = 4          # flagged weeks in a row kept out of the normal level
+slow_rise_recent_weeks = 4      # "watch" test: these weeks together ...
+slow_rise_reference_weeks = 12  # ... against the average of this many weeks before them
+
+[coverage]
+# UNTUNED starting choices. The plan only says: compare articles per area with a normal level.
+min_history_weeks = 8           # fewer earlier weeks with data -> low data
+min_normal_articles = 3         # an area that usually has fewer a week is always low data
+low_below_share_of_normal = 0.5 # this week under half of normal -> low data
+
+[dedup]
+text_similarity_min = 0.85      # "roughly 0.85" in the plan
+max_hours_apart = 48
+max_km_apart = 2.0
+same_crime_type = true
+
+[geo]
+h3_resolution = 8               # "around 8" in the plan
+# City-wide names never get a map point. Rebuild places.csv after changing this list.
+city_level_names = ["hyderabad", "secunderabad", "warangal", "cyberabad", "rachakonda", "telangana"]
+precision_levels = ["exact_place", "locality", "police_station", "district_or_city", "unknown"]
+# Suggested, not yet checked against the dedup code: no point for city-level or unknown places,
+# so the 2 km rule cannot merge reports just because both say "Hyderabad".
+coordinates_only_for = ["exact_place", "locality", "police_station"]
+online_geocoder_enabled = false
+# Place list: places.csv. Areas a person has confirmed: place_confirmations.csv.
+# OpenStreetMap search rectangles [south, west, north, east], used by fetch_osm.py.
+search_boxes = [[17.15, 78.15, 17.70, 78.75], [17.85, 79.40, 18.15, 79.75]]
+# Wider rectangles for POLICE STATIONS only, one per city above. Widening localities too made
+# 36 usable names ambiguous when tried.
+station_search_boxes = [[17.15, 78.15, 17.70, 78.75], [17.45, 78.95, 18.35, 80.05]]
+duplicate_mapping_max_km = 3.0  # UNTUNED. Same name mapped twice this close: use the larger place type
+ambiguous_station_max_km = 3.0  # UNTUNED. Repeated locality name: use the named station's point if this close to one
+nearest_station_max_km = 5.0    # UNTUNED. Nearest mapped station is NOT its jurisdiction.
+
+[comparison_check]
+# UNTUNED. Flag for a person to check if two comparable trends move in opposite
+# directions, or their percent changes differ by more than this many points.
+max_gap_points = 50

@@ -1,0 +1,292 @@
+@import "tailwindcss";
+
+/* Light ivory palette. Token names are kept from the first dark theme:
+   "night" is the page background and "ink" the text colour. */
+@theme {
+  --color-night: #f6f3ee;
+  --color-night-2: #eee9e1;
+  --color-panel: #ffffff;
+  --color-panel-2: #f3eee6;
+  --color-ink: #1b1d2e;
+  --color-mute: #5b5870;
+  --color-faint: #8d89a0;
+  --color-gold: #a8741f;
+  --color-rose: #b8484b;
+  --color-peach: #c0672c;
+  --color-ok: #2e8558;
+
+  /* Evidence colours, used identically everywhere */
+  --color-ev-unverified: #7d8196;
+  --color-ev-reported: #3d74c2;
+  --color-ev-corroborated: #2e8558;
+  --color-ev-official: #a8741f;
+  --color-ev-debunked: #c0453f;
+
+  --font-display: var(--font-fraunces), var(--font-telugu), Georgia, serif;
+  --font-sans: var(--font-dmsans), var(--font-telugu), system-ui, sans-serif;
+  --font-mono: var(--font-plex), ui-monospace, monospace;
+  --font-axmono: var(--font-geistmono), ui-monospace, monospace;
+  --font-axserif: var(--font-instrument), Georgia, serif;
+  --font-axsans: var(--font-inter), system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(27 29 46 / 0.04), 0 14px 34px -18px rgb(27 29 46 / 0.22);
+}
+
+html {
+  color-scheme: light;
+}
+
+/* Dark island for content on top of the night photo: re-points the tokens locally. */
+.on-photo {
+  --color-night: #0f1226;
+  --color-night-2: #141834;
+  --color-panel: #1a1f40;
+  --color-ink: #f3ece2;
+  --color-mute: #c7c2d8;
+  --color-faint: #9a96b3;
+  --color-gold: #e0b468;
+  --color-peach: #efb48a;
+  --color-ok: #7fcb9f;
+  color: var(--color-ink);
+}
+
+html,
+body {
+  background: var(--color-night);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgb(168 116 31 / 0.25);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(27 29 46 / 0.18) transparent;
+}
+
+.maplibregl-popup-content {
+  background: var(--color-panel);
+  color: var(--color-ink);
+}
+.maplibregl-ctrl-attrib {
+  background: rgb(255 255 255 / 0.8) !important;
+  color: var(--color-mute);
+}
+.maplibregl-ctrl-attrib a {
+  color: var(--color-mute) !important;
+}
+
+/* Fraunces: soften the serif and let optical size follow font size */
+.font-display {
+  font-variation-settings: "SOFT" 60;
+  font-optical-sizing: auto;
+  font-weight: 350;
+}
+
+/* ---------- motion (landing) ---------- */
+@keyframes kenburns {
+  from { transform: scale(1.14) translateY(1.5%); }
+  to { transform: scale(1) translateY(0); }
+}
+@keyframes rise {
+  from { transform: translateY(105%); }
+  to { transform: none; }
+}
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -10px; }
+}
+@keyframes chip {
+  0% { opacity: 0; transform: translate(-50%, calc(-100% - 6px)) scale(0.92); }
+  12% { opacity: 1; transform: translate(-50%, calc(-100% - 14px)) scale(1); }
+  78% { opacity: 1; transform: translate(-50%, calc(-100% - 14px)) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, calc(-100% - 24px)) scale(0.98); }
+}
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0); opacity: 0.5; }
+  50% { transform: translateY(6px); opacity: 1; }
+}
+@keyframes fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes swap-in {
+  from { opacity: 0; transform: translateY(14px); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes pulse-dot {
+  0% { box-shadow: 0 0 0 0 rgb(168 116 31 / 0.45); }
+  100% { box-shadow: 0 0 0 10px rgb(168 116 31 / 0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(var(--ry, 28px));
+    transition:
+      opacity 1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms),
+      transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms);
+  }
+  .reveal[data-in] { opacity: 1; transform: none; }
+
+  /* word-by-word headline reveal: each word rises out of its own mask */
+  .word {
+    display: inline-block;
+    transform: translateY(110%) rotate(3deg);
+    transform-origin: left bottom;
+    transition: transform 1s cubic-bezier(0.2, 0.75, 0.15, 1) calc(var(--i) * 65ms + var(--d, 0ms));
+  }
+  [data-in] .word { transform: none; }
+
+
+  .intro-rise { animation: rise 0.9s cubic-bezier(0.2, 0.75, 0.15, 1) both; }
+
+  [data-magnetic] {
+    transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.2s, color 0.2s, box-shadow 0.2s;
+  }
+
+  /* hairline that draws itself */
+  .draw-line { transform: scaleX(0); transform-origin: left; transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms); }
+  [data-in] .draw-line, .draw-line[data-in] { transform: scaleX(1); }
+
+  .kenburns { animation: kenburns 26s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .marquee { animation: marquee 70s linear infinite; }
+  .marquee:hover { animation-play-state: paused; }
+  .bob { animation: bob 2.4s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  .surge-chip { animation: chip 2.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .draw-in * { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 3.4s cubic-bezier(0.6, 0, 0.2, 1) 0.2s forwards; }
+  .pulse-dot { animation: pulse-dot 1.8s ease-out infinite; }
+  .swap-in { animation: swap-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .tab-progress { animation: fill var(--dur, 6s) linear forwards; transform-origin: left; }
+
+  /* page scroll progress, CSS-only where scroll timelines are supported */
+  @supports (animation-timeline: scroll()) {
+    .scroll-progress { animation: fill linear both; animation-timeline: scroll(root); transform-origin: left; }
+  }
+}
+
+/* Console: clean product-dashboard look, so the editorial serif becomes a tight sans there */
+.console .font-display {
+  font-family: var(--font-sans);
+  font-variation-settings: normal;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* hatched fills for charts */
+.hatch {
+  background-image: repeating-linear-gradient(135deg, var(--hatch, currentColor) 0 2px, transparent 2px 7px);
+}
+
+/* masks for word/line reveals */
+.word-mask,
+.mask-line {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}
+
+
+/* ---------- landing page (sky / monospace style) ---------- */
+.axiom {
+  --color-gold: #2a6fc4; /* accents follow the sky blue on the landing page */
+  font-family: var(--font-axsans);
+}
+.axiom .font-display {
+  font-family: var(--font-axmono);
+  font-variation-settings: normal;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+.axiom .font-display em {
+  font-family: var(--font-axserif);
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: -0.01em;
+}
+.axiom .font-mono { font-family: var(--font-axmono); }
+
+@keyframes turn {
+  0%, 100% { transform: perspective(900px) rotateY(-28deg) rotateX(4deg) translateY(0); }
+  50% { transform: perspective(900px) rotateY(28deg) rotateX(-3deg) translateY(-10px); }
+}
+@keyframes blink3 {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sky-turn { animation: turn 7s ease-in-out infinite; }
+  .blink3 > * { animation: blink3 1.4s ease-in-out infinite; }
+  .blink3 > *:nth-child(2) { animation-delay: 0.2s; }
+  .blink3 > *:nth-child(3) { animation-delay: 0.4s; }
+  .card-in { animation: card-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .marquee-fast { animation: marquee 28s linear infinite; }
+}
+
+/* animated red–blue backdrop for the landing hero */
+.siren-bg {
+  background: linear-gradient(125deg, #0d1f5c 0%, #1f4fd6 30%, #6a1b4d 55%, #d81f33 75%, #1f4fd6 100%);
+  background-size: 300% 300%;
+}
+.siren-blob-red { left: 35%; top: 5%; }
+.siren-blob-blue { left: 55%; top: 40%; }
+@keyframes siren-shift {
+  0%, 100% { background-position: 0% 40%; }
+  50% { background-position: 100% 60%; }
+}
+@keyframes blob-red {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40%, 35%) scale(1.15); }
+  66% { transform: translate(-10%, 60%) scale(0.9); }
+}
+@keyframes blob-blue {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(-45%, -40%) scale(0.9); }
+  66% { transform: translate(-15%, -10%) scale(1.2); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .siren-bg { animation: siren-shift 14s ease-in-out infinite; }
+  .siren-blob-red { animation: blob-red 11s ease-in-out infinite; }
+  .siren-blob-blue { animation: blob-blue 13s ease-in-out infinite; }
+}
+
+/* hero feature carousel: right-to-left slides with eased, overlapping motion */
+@keyframes slide-in-right { from { transform: translateX(104%); opacity: 0.4; } to { transform: none; opacity: 1; } }
+@keyframes slide-in-left { from { transform: translateX(-104%); opacity: 0.4; } to { transform: none; opacity: 1; } }
+@keyframes slide-out-left { from { transform: none; opacity: 1; } to { transform: translateX(-104%); opacity: 0; } }
+@keyframes slide-out-right { from { transform: none; opacity: 1; } to { transform: translateX(104%); opacity: 0; } }
+@keyframes slide-child { from { transform: translateX(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slide-progress { from { width: 0; } to { width: 100%; } }
+@media (prefers-reduced-motion: no-preference) {
+  .slide-in-right { animation: slide-in-right 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .slide-in-left { animation: slide-in-left 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .slide-out-left { animation: slide-out-left 0.9s cubic-bezier(0.64, 0, 0.36, 1) both; }
+  .slide-out-right { animation: slide-out-right 0.9s cubic-bezier(0.64, 0, 0.36, 1) both; }
+  .slide-in-right .slide-child, .slide-in-left .slide-child { animation: slide-child 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both; }
+  .slide-progress { animation: slide-progress 3.4s linear both; }
+  .slide-in-right .slide-child + .slide-child, .slide-in-left .slide-child + .slide-child { animation-delay: 0.3s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide-out-left, .slide-out-right { display: none; }
+  .slide-progress { width: 100%; }
+}
+

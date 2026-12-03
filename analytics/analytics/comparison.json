@@ -1,0 +1,137 @@
+{
+  "title": "Narcotics cases registered, 2022-2024",
+  "measure": "NCRB cases: possession for personal use + possession for trafficking",
+  "areas": [
+    {
+      "area": "Cyberabad",
+      "years": [
+        {
+          "year": 2022,
+          "personal_use": 129,
+          "trafficking": 69,
+          "total": 198,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        },
+        {
+          "year": 2023,
+          "personal_use": 130,
+          "trafficking": 168,
+          "total": 298,
+          "source": "NCRB via Esri India Living Atlas (district layer)",
+          "note": "2023 from district layer; row mapping tested on 2024 (layer row 'Ranga Reddy')"
+        },
+        {
+          "year": 2024,
+          "personal_use": 403,
+          "trafficking": 58,
+          "total": 461,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        }
+      ],
+      "change_2022_2023_pct": 50.5,
+      "change_2023_2024_pct": 54.7,
+      "change_2022_2024_pct": 132.8
+    },
+    {
+      "area": "Warangal",
+      "years": [
+        {
+          "year": 2022,
+          "personal_use": 6,
+          "trafficking": 76,
+          "total": 82,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        },
+        {
+          "year": 2023,
+          "personal_use": 0,
+          "trafficking": 75,
+          "total": 75,
+          "source": "NCRB via Esri India Living Atlas (district layer)",
+          "note": "2023 from district layer; row mapping tested on 2024"
+        },
+        {
+          "year": 2024,
+          "personal_use": 0,
+          "trafficking": 151,
+          "total": 151,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        }
+      ],
+      "change_2022_2023_pct": -8.5,
+      "change_2023_2024_pct": 101.3,
+      "change_2022_2024_pct": 84.1
+    },
+    {
+      "area": "Hyderabad + Railway Police",
+      "years": [
+        {
+          "year": 2022,
+          "personal_use": 112,
+          "trafficking": 239,
+          "total": 351,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        },
+        {
+          "year": 2023,
+          "personal_use": 132,
+          "trafficking": 163,
+          "total": 295,
+          "source": "NCRB via Esri India Living Atlas (district layer)",
+          "note": "2023 from district layer; row mapping tested on 2024"
+        },
+        {
+          "year": 2024,
+          "personal_use": 59,
+          "trafficking": 348,
+          "total": 407,
+          "source": "NCRB via India Data Portal (police units)",
+          "note": ""
+        }
+      ],
+      "change_2022_2023_pct": -16.0,
+      "change_2023_2024_pct": 38.0,
+      "change_2022_2024_pct": 16.0
+    }
+  ],
+  "news": {
+    "coverage_ratio": null,
+    "reason": "Not computed. The Times of India headlines end in March 2022, so they cannot cover full years 2022-2024, and they do not settle the police area."
+  },
+  "notes": [
+    "Counts are registered cases (personal use + trafficking). They do not measure drug use or all drug activity.",
+    "A rise does not show why it happened. Recording and police enforcement can also change the count.",
+    "2023* comes from a different third-party source (an Esri district layer). Its row mapping is inferred from 2024.",
+    "Checked against NCRB: all three areas for 2022; for 2024, the state total and Hyderabad city (347, Commissionerate only).",
+    "Not checked against NCRB: 2023 area figures; 2024 Cyberabad, Warangal and Railway Police.",
+    "State totals for 2022 and 2023 match the Government of India (PIB) release. That does not prove each area figure.",
+    "Both sources are third-party copies. Reuse terms: cleared for every area figure shown here: Hyderabad (including Railway Police Secunderabad), Cyberabad and Warangal (reported by Harishram B, 29 Nov 2026)."
+  ],
+  "sources": [
+    {
+      "name": "NCRB via India Data Portal (2022, 2024)",
+      "url": "https://ckandev.indiadataportal.com/dataset/crime-statistics"
+    },
+    {
+      "name": "NCRB via Esri India Living Atlas (2023)",
+      "url": "https://livingatlas.esri.in/server1/rest/services/NCRB/District_Wise_SLL_Crimes_2022/MapServer"
+    },
+    {
+      "name": "NCRB 2022 district table (check)",
+      "url": "https://www.ncrb.mha.gov.in/uploads/files/2-DistrictwiseSLLCrimes20221.xlsx"
+    },
+    {
+      "name": "NCRB 2024 Volume I (check)",
+      "url": "https://www.ncrb.mha.gov.in/uploads/files/11CrimeinIndia2024-VolumeI.pdf"
+    },
+    {
+      "name": "PIB state totals",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247659&reg=3&lang=2"
+    }
+  ]
+}

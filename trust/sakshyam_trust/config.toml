@@ -1,0 +1,87 @@
+# Sakshyam trust layer config (Harishram B).
+# Every number here is a DEFAULT starting point, not a tuned or measured value.
+
+[llm]
+model = "claude-haiku-5-5"             # cheap model first
+escalation_model = "claude-sonnet-5-5" # retried only when the first answer fails validation
+prompt_version = "v1"                  # bump to invalidate the extraction cache
+
+[dedup]
+similarity = 0.85               # cosine similarity for "same story"
+syndication_similarity = 0.95   # near-identical copies from different publishers count as one origin
+max_hours_apart = 48
+max_km_apart = 2.0
+embedding_model = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+
+[detect]
+# Used by Guru's surge detector (analytics/surge.py). Untuned.
+# Team decision still open: Guru's own draft uses min_history_weeks = 8. With 8, the 6-week mock set can
+# raise no alert at all. 4 is the value this pipeline already used.
+p_threshold = 0.01
+ewma_alpha = 0.3
+min_history_weeks = 4
+max_weeks_held_out = 4          # flagged weeks kept out of the normal level, at most this many in a row
+slow_rise_recent_weeks = 4      # "watch" prompt (never an alert): these weeks together ...
+slow_rise_reference_weeks = 12  # ... against up to this many weeks before them
+min_baseline = 0.5              # floor so an all-zero history does not make every count "significant"
+
+[passport]
+min_origins = 2                 # distinct official publishers behind an alert
+crackdown_share_jump = 0.25     # enforcement share above the area's usual share by this much -> flag
+volume_spike_ratio = 2.0        # records per event this week vs usual records per event -> flag
+low_data_min_weekly = 1.0       # usual weekly records below this -> "low data", never "safe"
+max_age_days = 14               # newest supporting report must be this recent at the replay date
+
+[privacy]
+small_count_threshold = 10      # protected views show counts 1-9 as "<10"; a true zero stays 0
+
+[areas]
+# Telangana commissionerates accepted by validation. "Rachakonda" is deliberately absent (renamed Malkajgiri).
+commissionerates = ["Hyderabad", "Cyberabad", "Warangal", "Malkajgiri", "Future City"]
+
+# A note that names one of these, no Telangana place and not "Telangana" is outside coverage and dropped.
+outside_places = ["Mumbai", "Bengaluru", "Bangalore", "Goa", "Delhi", "Chennai", "Pune", "Kolkata", "Kerala",
+                  "Karnataka", "Odisha", "Visakhapatnam", "Vizag", "Vijayawada", "Andhra Pradesh"]
+
+[areas.localities]
+# FALLBACK ONLY for the rule-based extractor. Guru's OSM gazetteer replaces this.
+Gachibowli = "Cyberabad"
+Madhapur = "Cyberabad"
+Kondapur = "Cyberabad"
+Kukatpally = "Cyberabad"
+Miyapur = "Cyberabad"
+Raidurgam = "Cyberabad"
+"Banjara Hills" = "Hyderabad"
+"Jubilee Hills" = "Hyderabad"
+Begumpet = "Hyderabad"
+Charminar = "Hyderabad"
+Secunderabad = "Hyderabad"
+Nampally = "Hyderabad"
+Hanamkonda = "Warangal"
+Kazipet = "Warangal"
+Subedari = "Warangal"
+
+[keywords]
+crime = ["seiz", "arrest", "raid", "held with", "held for", "bust", "marijuana", "narcotic", "cocaine", "heroin",
+         "hashish", "lsd", "mdma", "mephedrone", "smuggl", "ndps", "ganja", "drug", "theft", "burglary", "fraud", "cheated",
+         "murder", "assault", "snatch", "booked", "case registered", "fir registered", "apprehended", "nabbed",
+         "pocso", "rape", "dowry", "domestic violence", "gang", "racket", "peddl"]
+# Checked BEFORE any LLM call: a match drops the note and nothing about it is kept.
+sensitive = ["pocso", "minor girl", "minor boy", "child sexual", "sexual assault", "sexual offence",
+             "sexual harassment", "rape", "molest", "domestic violence", "dowry"]
+enforcement = ["seiz", "arrest", "raid", "apprehended", "bust", "confiscated", "nabbed", "detained", "held",
+               "special drive", "probe", "questioned", "quizzed", "grilled", "summon", "appears before"]
+hedging = ["allegedly", "reportedly", "rumour", "rumor", "viral video", "unconfirmed", "purported",
+           "claims on social media"]
+denial = ["denied", "fake news", "false claim", "no such incident", "baseless", "misleading", "clarified that"]
+
+[keywords.crime_types]
+narcotics = ["ganja", "cannabis", "marijuana", "weed", "heroin", "cocaine", "mdma", "ndps", "drug", "narcotic",
+             "opium", "hashish", "hash oil", "brown sugar", "lsd", "mephedrone", "methamphetamine", "poppy", "peddl"]
+cybercrime_fraud = ["cybercrime", "cyber crime", "cyber fraud", "online fraud", "part-time job", "digital arrest", "investment scam", "cheated"]
+chain_snatching = ["chain snatching", "snatched"]
+theft_burglary = ["theft", "burglary", "stolen", "house-breaking", "robbery"]
+murder = ["murder", "killed", "homicide"]
+assault = ["assault", "attacked", "stabbed"]
+organised_crime = ["syndicate", "racket", "organised crime", "interstate gang"]
+crimes_against_women = ["stalking", "eve-teasing"]

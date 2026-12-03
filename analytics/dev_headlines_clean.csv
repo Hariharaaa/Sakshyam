@@ -1,0 +1,358 @@
+report_id,publish_date,category,headline_text,match_tier,crime_type,kind,incident_date,location_text,hedging,denial,sensitive_category,label_status
+T0001,2001-10-02,city.hyderabad,Cops smoke out dealer of marijuana,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0002,2001-12-30,city.hyderabad,Ganja plants destroyed,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0003,2002-01-10,city.hyderabad,Seven quintals of ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0004,2002-01-21,city.hyderabad,90 kg of dry ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0006,2002-07-19,city.hyderabad,Agency areas turn hotbed for ganja,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0007,2002-09-03,city.hyderabad,Drugs laced with Viagra seized,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0008,2002-11-01,city.hyderabad,Police burn illegal ganja crops in Warangal dist,substance_term,unclear,,,Warangal,false,false,false,rule_suggested_unverified
+T0009,2003-01-31,city.hyderabad,DCA task force seizes sample drugs in state,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0010,2003-06-06,city.hyderabad,Rs 16 crore worth of ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0011,2003-06-26,city.hyderabad,Drug addicts flock to cleanup centres,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0012,2003-06-27,city.hyderabad,Peer pressure makes drug abuse soar,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0013,2003-08-03,city.hyderabad,Drug smuggling case: Court acquits ex-DSP,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0014,2003-08-14,city.hyderabad,Three opium dealers held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0015,2003-08-22,city.hyderabad,4.8-kg opium seized; 5 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0016,2003-10-22,hyderabad-times,Narcotics Cell needs rehab,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0017,2004-01-18,city.hyderabad,Middle-aged women take to drugs,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0018,2004-06-08,city.hyderabad,Rs 100 cr drug racket busted,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0019,2006-06-06,hyderabad-times,'Cocaine entered Rahul's body through medication',substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0020,2006-06-11,hyderabad-times,My drug abuse phase taught me a lot about life,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0021,2007-07-20,city.hyderabad,Foreigner held for selling cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0022,2007-09-02,city.hyderabad,Cops seize ganja; stolen goods,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0023,2008-05-11,city.hyderabad,Thai woman held at airport with heroin worth Rs 2.2 crore,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0025,2008-12-21,city.hyderabad,Rs 1cr worth drug seized,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0026,2009-01-22,city.hyderabad,Pickpocket held with a kilo marijuana,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0027,2009-01-31,city.hyderabad,Nigerian held for drug smuggling,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0028,2009-05-10,city.hyderabad,80 kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0029,2009-06-06,city.hyderabad,Marijuana worth Rs one cr seized at Khammam,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0030,2009-08-11,city.hyderabad,2 Osmania University dons quit over 'ganja' row,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0031,2009-10-06,city.hyderabad,Drugs supply chain cut off in flood-hit areas,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0032,2009-10-26,city.hyderabad,Rs 2.25 cr worth ganja destroyed,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0033,2010-03-02,city.hyderabad,Two more arrested in drug seizure case,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0034,2010-04-30,city.hyderabad,Youth held with Rs 1.92 cr worth drugs,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0035,2010-07-18,city.hyderabad,Police seize ganja worth Rs 2 cr,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0036,2010-07-22,city.hyderabad,Cops bust Ugandan drug peddlers; get a whiff of Tollywood deals,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0037,2010-08-03,city.hyderabad,Nigerian arrested for selling drugs,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0038,2010-08-04,city.hyderabad,Nigerian held; cocaine worth Rs 10L seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0039,2010-08-07,city.hyderabad,5 held for selling fake brown sugar,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0040,2010-08-09,city.hyderabad,Nigerian held; cocaine worth Rs 10L seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0041,2010-08-21,city.hyderabad,Tollywood high on cocaine,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0042,2010-08-29,city.hyderabad,Alarming rise in drug abuse among youth; say police,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0043,2010-09-23,city.hyderabad,2 excise cops under scanner for 'links' with drug mafia,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0044,2010-11-19,city.hyderabad,City getting high on cocaine,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0045,2010-11-19,city.hyderabad,Drug peddler dodged airport security,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0046,2010-11-23,city.hyderabad,Another drug haul in city; 6 arrested,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0047,2010-12-04,city.hyderabad,3 lakh ganja plants destroyed,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0048,2010-12-16,city.hyderabad,Drug bust: Cops set stage to let off actor's brothers,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0049,2011-01-11,city.hyderabad,Drug racket busted; 14 held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0050,2011-01-18,city.hyderabad,Drug racket busted; 14 held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0051,2011-02-12,city.hyderabad,Jeevitha's producer brother held with cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0052,2011-03-21,city.hyderabad,Vijayawada cops bust drugs racket; seize 13;000 vials,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0053,2011-04-01,city.hyderabad,Sudanese held; 10 gm cocaine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0054,2011-05-30,city.hyderabad,2 drug peddlers arrested; 25 gms cocaine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0056,2011-07-26,city.hyderabad,CCS takes over cocaine case,substance_term,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0057,2011-08-09,city.hyderabad,Drug case: Hunt on for 'Small Brother',drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0059,2011-10-21,city.hyderabad,Tirupati drug bust linked to Tollywood?,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0060,2011-10-24,city.hyderabad,Cocaine peddlers held in Jubilee Hills,substance_term,narcotics,enforcement,,Jubilee Hills,false,false,false,rule_suggested_unverified
+T0061,2011-11-23,city.hyderabad,Three marijuana peddlers arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0062,2011-11-25,city.hyderabad,NIT grapples with drug menace,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0063,2011-12-12,city.hyderabad,Kenyan natamprsquol nabbed in city drug bust,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0064,2011-12-21,city.hyderabad,Cocaine peddler arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0065,2011-12-21,city.hyderabad,Drug peddlers well stocked for New Year,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0066,2011-12-22,city.hyderabad,Cops out to rid Hyderabad of drug menace,drug_context,not_crime,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0067,2011-12-25,city.hyderabad,Drug peddlers taking aerial route,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0068,2011-12-28,city.hyderabad,Narcotics worth 1cr seized; 4 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0069,2011-12-29,city.hyderabad,Lawyer cop held in opium bust,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0070,2012-01-01,city.hyderabad,Anti-drunken drive pushes youth into ganja grip,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0071,2012-02-23,city.hyderabad,Anti-Narcotics Cell to start functioning from today,substance_term,not_crime,,,,false,false,false,rule_suggested_unverified
+T0072,2012-02-24,city.hyderabad,Anti-narcotic cell opened,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0073,2012-02-29,city.hyderabad,3 brothers arrested with 113 kg of ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0074,2012-03-28,city.hyderabad,Rs 10 lakh worth brown sugar seized; three arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0075,2012-04-01,city.hyderabad,400kg ganja seized by cops,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0076,2012-04-18,city.hyderabad,Cops seize 60 Kg marijuana,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0077,2012-06-06,city.hyderabad,30 kg marijuana seized from train,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0078,2012-06-20,city.hyderabad,Police struggle to crack LSD supply,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0079,2012-07-03,city.hyderabad,3 MCA students nabbed with 500gm of charas,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0080,2012-07-07,city.hyderabad,Ganja worth Rs 18 lakh seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0081,2012-08-03,city.hyderabad,Drug peddlers arrested,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0082,2012-08-10,city.hyderabad,180 kgs ganja seized; 2 nabbed,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0083,2012-09-09,city.hyderabad,Ex-Armyman held for selling opium,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0084,2012-10-07,city.hyderabad,400 kg of ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0085,2012-10-21,city.hyderabad,Rs 30 thousand worth cocaine seized from Goan bus driver in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0086,2012-11-03,city.hyderabad,Two held with narcotics worth Rs 3 crore at Hyderabad airport,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0087,2012-11-04,city.hyderabad,Major drug bust in Hyderabad,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0088,2012-12-09,city.hyderabad,Actor; friend held with cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0089,2012-12-26,city.hyderabad,Cocaine haul in Andhra Pradesh ahead of New Year festivities,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0090,2012-12-29,city.hyderabad,Police to act tough on drug peddlers,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0091,2013-01-02,city.hyderabad,4 students held; drugs seized,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0092,2013-02-11,city.hyderabad,Ketamine worth nearly Rs 2cr seized at airport,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0093,2013-02-24,city.hyderabad,Ganja worth Rs 30cr torched,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0094,2013-03-02,city.hyderabad,Hetero Drugs DGM held for reactor blast,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0095,2013-04-25,city.hyderabad,Task Force sleuths nab six ganja peddlers,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0096,2013-06-24,city.hyderabad,150 kgs of ganja seized; 2 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0097,2013-08-11,city.hyderabad,Man held with brown sugar worth Rs 3L,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0098,2013-08-27,city.hyderabad,Ranga Reddy police launch crackdown on narcotics sale,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0099,2013-11-23,city.hyderabad,Two students held with ketamine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0100,2013-11-29,city.hyderabad,Six arrested for making; peddling drugs,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0101,2014-03-11,city.hyderabad,Chemistry graduates held for making drugs,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0102,2014-03-19,city.hyderabad,Mozambican held; 20 kg ketamine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0103,2014-03-25,city.hyderabad,Nigerian; Tollywood actor held; cocaine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0104,2014-04-18,city.hyderabad,Four drug peddlers nabbed; opium seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0105,2014-04-22,city.hyderabad,2 drug peddlers held; 17kg of ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0106,2014-06-07,city.hyderabad,Drug peddler arrested at Gandhi Hospital,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0107,2014-06-17,city.hyderabad,Two Nigerians arrested; 17 grams of cocaine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0108,2014-08-03,city.hyderabad,2 Nigerians among 3 held with cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0109,2014-11-26,city.hyderabad,Akbar raises concerns over drug menace in Old City,drug_context,not_crime,,,,false,false,false,rule_suggested_unverified
+T0110,2015-02-18,city.hyderabad,Three of inter-state gang arrested with 48kg ganja near Secunderabad,substance_term,narcotics,enforcement,,Secunderabad,false,false,false,rule_suggested_unverified
+T0111,2015-02-26,city.hyderabad,Cocaine bust reveals peddlers' links with Tollywood,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0112,2015-03-28,city.hyderabad,ACB busts drugs official's corrupt deals,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0113,2015-05-26,city.hyderabad,State treasury staffer held; 1 crore worth heroin seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0114,2015-07-03,city.hyderabad,Drug rackets move closer home,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0115,2015-07-31,city.hyderabad,DRI seizes 121 kg alprazolam; arrest three,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0116,2015-09-03,city.hyderabad,14-day judicial custody for SA cocaine carrier,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0117,2015-09-11,city.hyderabad,3 arrested; 155 kg ephedrine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0118,2015-09-24,city.hyderabad,Drugs in toddy smuggled in from bordering states,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0119,2015-11-27,city.hyderabad,Drugs seized from Ghana national; 5 others,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0120,2015-11-28,city.hyderabad,Police bust drug ring that supplied to 5-star hotel; pubs,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0122,2015-11-30,city.hyderabad,Hyderabad cops fail to crack down on international drug mafia,drug_context,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0123,2015-12-17,city.hyderabad,Hyderabad: 2 drug peddlers held,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0124,2015-12-18,city.hyderabad,Drug peddlers the first 'deep web' arrests in Telangana; AP,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0132,2016-07-18,city.hyderabad,Drug peddler booked under Preventive Detention Act,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0141,2016-10-04,city.hyderabad,Drug bust: Bengaluru scientist held in Hyderabad,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0142,2016-10-05,city.hyderabad,Drug bust: Hunt on to nab cook of amphetamine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0145,2016-10-17,city.hyderabad,5 drug peddlers nabbed; hashish; LSD blots seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0147,2016-11-30,city.hyderabad,Mirchowk cops bust drug peddling gang,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0150,2016-12-12,city.hyderabad,Mumbai drug circuit high on Telangana cannabis crop,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0151,2016-12-23,city.hyderabad,Hyderabad puffs off 6000kg ganja in a year,substance_term,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0156,2017-01-07,city.hyderabad,32 kg ganja seized at Mangalhat; four arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0157,2017-01-09,city.hyderabad,1;000 kg ganja hidden under cabbage seized from truck,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0158,2017-01-11,city.hyderabad,DRI arrests kingpin in 814 kg drug bust case,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0159,2017-01-27,city.hyderabad,Rs 1 lakh narcotics haul at Seven Tombs; 3 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0160,2017-01-29,city.hyderabad,'Doctor of high' held: Chocolate cure turns to be ganja wrap,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0161,2017-01-30,city.hyderabad,Ganja sale on Instagram: Doctor inspired by rum balls & bhang,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0163,2017-02-14,city.hyderabad,Drug addict shot Warangal techie in US; sent to jail,drug_context,narcotics,unknown,,Warangal,false,false,false,rule_suggested_unverified
+T0164,2017-02-22,city.hyderabad,Nampally station now a den for drug addicts,drug_context,not_crime,,,Nampally,false,false,false,rule_suggested_unverified
+T0165,2017-02-26,city.hyderabad,Now; ganja guide on the click of a mouse,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0166,2017-03-11,city.hyderabad,4 held with 420kg ganja near OU,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0167,2017-03-12,city.hyderabad,Nigerian caught with 20 gm cocaine near Secunderabad Club,substance_term,narcotics,enforcement,,Secunderabad,false,false,false,rule_suggested_unverified
+T0168,2017-04-08,city.hyderabad,Drugs haul: Mandrax seized from waist lining of jeans,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0170,2017-04-09,city.hyderabad,Cocaine gang bust near Qutb Shahi tombs,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0171,2017-04-16,city.hyderabad,Rs 2.3 crore worth ketamine seized from smuggler,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0172,2017-04-25,city.hyderabad,Man grows ganja at home; held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0174,2017-05-05,city.hyderabad,Eight engineering students held for peddling ganja at Hyderabad college,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0176,2017-06-02,city.hyderabad,Hyderabad police seize ketamine; arrest trio from Kadapa,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0177,2017-06-14,city.hyderabad,Drug peddlers held with 70 kg ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0178,2017-06-18,city.hyderabad,Big drug bust in Golconda; 2 held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0179,2017-06-30,city.hyderabad,Big cocaine haul by task force in Kondapur; 4 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0181,2017-07-05,city.hyderabad,Drug racket: 4 more peddlers arrested,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0185,2017-07-13,city.hyderabad,Drug trade: Ex-NASA scientist arrested from Hyderabad,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0186,2017-07-15,city.hyderabad,Cybernetics graduate arrested for selling LSD over Darknet,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0187,2017-07-15,city.hyderabad,Drug bust: Big Tollywood names tumble out,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0190,2017-07-20,city.hyderabad,Biscuits laced with LSD seized; 9 peddlers held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0191,2017-07-20,city.hyderabad,Drug racket: SIT grills top Tollywood director Puri Jagannadh,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0192,2017-07-22,city.hyderabad,Hyderabad drug racket: Telugu star Tarun appears before SIT,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0193,2017-07-22,city.hyderabad,Hyderabad drugs case: 240 kg ganja seized; two drug peddlers arrested,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0195,2017-07-22,city.hyderabad,Hyderabad drugs case: Drug freeze by tracking banking trail on Darknet,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0196,2017-07-22,city.hyderabad,Hyderabad drugs case: IBM techie among five arrested for having ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0198,2017-07-23,city.hyderabad,Hyderabad Drugs case: Ram Gopal Varma kicks up storm on social media,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0201,2017-07-23,city.hyderabad,Techies say cops should focus on dangerous drugs; not ganja,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0202,2017-07-24,city.hyderabad,Hyderabad drug racket: The probe so far,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0205,2017-07-25,city.hyderabad,Hyderabad drug case: Actor Navdeep sweats; Kajal Aggarwal tense,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0207,2017-07-25,city.hyderabad,Hyderabad drug case: Why pubs owned by TRS netas have free run; asks A Revanth Reddy,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0208,2017-07-25,city.hyderabad,Nigerian gang busted; woman aide arrested with cocaine; brown sugar,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0209,2017-07-26,city.hyderabad,Hyderabad drug case: Don't take Charmee Kaur 's samples; court tells SIT,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0210,2017-07-26,city.hyderabad,Hyderabad drug case: IT department identifies over 40 cyber junkies; alerts firms,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0211,2017-07-26,city.hyderabad,Hyderabad drug case: When sad; why not pot? Puri Jagannadh's FB post,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0214,2017-07-27,city.hyderabad,Out of Big Boss house; Mumait in hot seat for drug quiz today,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0216,2017-07-28,city.hyderabad,Hyderabad drug case: Bigg Boss weeps as actress quits,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0218,2017-07-28,city.hyderabad,Hyderabad drug case: IT issues advisory to city cyber hub,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0219,2017-07-28,city.hyderabad,Weed out drug mafia; but don't kill this techie's career. Read her story,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0220,2017-07-29,city.hyderabad,Hyderabad Drug case: Experts say public posturing has devastating results,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0221,2017-07-29,city.hyderabad,Hyderabad drug case: SIT can't breach Teja wall on Belgium & Thai rave parties,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0222,2017-07-29,city.hyderabad,hyderabad drug case rs 1 lakh reward to smash drug ring to sleuths kcr,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0223,2017-07-30,city.hyderabad,Hyderabad drug case: Ravi Teja driver in SIT hot seat,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0224,2017-07-30,city.hyderabad,Hyderabad drug case: Residents take out anti-drug march in Komathwadi,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0225,2017-08-01,city.hyderabad,Hyderabad drugs case: SIT quizzes actor Taneesh for 4 hours,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0227,2017-08-02,city.hyderabad,South African national lands in drug net as SIT wraps up Nandu probe,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0228,2017-08-05,city.hyderabad,Hyderabad drug case: Dutch drug peddler in cop custody,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0229,2017-08-08,city.hyderabad,My Mike innocent; it's case of mistaken identity; says Dutch drug peddler's wife,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0230,2017-08-09,city.hyderabad,1;078kg ganja seized this year on South Central Railway network,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0232,2017-08-15,city.hyderabad,Narco nab: 3 locals and a Nigerian caught; drug contraband seized,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0233,2017-08-15,city.hyderabad,Weed on wheels: Police link railway coolies to ganja gangs,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0234,2017-08-19,city.hyderabad,Nigerian peddler held; 20gm cocaine seized at Golconda,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0237,2017-09-15,city.hyderabad,Two brothers held with 1.4kg opium; say dad is addict,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0238,2017-10-16,city.hyderabad,Hyderabad's Anglo Indian community take to the streets to campaign against drug menace,drug_context,not_crime,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0239,2017-10-22,city.hyderabad,Ex-minister booked for bid to frame TRS leader in drugs case,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0240,2017-10-23,city.hyderabad,Ex-Cong minister plants ganja in TRS worker's home; booked,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0243,2017-11-23,city.hyderabad,Drug mafia use concerts as hub,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0244,2017-12-04,city.hyderabad,3 peddlers nabbed; 292kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0245,2017-12-05,city.hyderabad,Celebrity drug bust: Bail for Dutch 'peddler' Kamminga FSL Failed To Test Seized Substance,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0246,2017-12-11,city.hyderabad,Contraband smuggled on train from Rajasthan; two held with 1.5kg opium,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0248,2017-12-30,city.hyderabad,3 African nationals held for smuggling cocaine and heroin,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0249,2017-12-31,city.hyderabad,Nigerian couple arrested for supplying drugs on the eve of New Year,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0253,2018-02-10,city.hyderabad,Drug racket busted in city; 3 arrested,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0260,2018-03-24,city.hyderabad,Huge haul: 780kg ganja worth Rs 93 lakh seized; two arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0263,2018-04-17,city.hyderabad,Two held at railway station; 26kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0264,2018-05-17,city.hyderabad,66kg ganja worth Rs 7 lakh seized; 4 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0265,2018-07-15,city.hyderabad,15 LSD blots seized; 2 peddlers arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0269,2018-08-16,city.hyderabad,Cocaine expose: Addicts mostly techies; students,substance_term,not_crime,,,,false,false,false,rule_suggested_unverified
+T0275,2018-09-28,city.hyderabad,Nigerian held with 113gm cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0280,2019-01-01,city.hyderabad,Calangute-based peddler held in Hyderabad; 89g cocaine seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0282,2019-01-12,city.hyderabad,Now; Rohingyas peddle narcotics in Hyderabad; 2 held,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0283,2019-01-23,city.hyderabad,Vizag duo held for peddling ganja; 102 kg contraband seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0285,2019-03-14,city.hyderabad,Drug racket busted; 5 held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0291,2019-05-07,city.hyderabad,Tollywood drug case: Only 4 charge sheets filed by SIT,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0293,2019-05-18,city.hyderabad,3 held from Renigunta in alprazolam case,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0295,2019-06-03,city.hyderabad,Hyderabad: 3 peddlers held; drugs seized,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0298,2019-06-16,city.hyderabad,DRI seizes ganja worth Rs 1.9 crore on outskirts; 2 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0299,2019-06-18,city.hyderabad,Tanzanian arrested for drug peddling; cocaine seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0300,2019-06-19,city.hyderabad,Drug peddler and wife held in Banjara Hills; cocaine seized,substance_term,narcotics,enforcement,,Banjara Hills,false,false,false,rule_suggested_unverified
+T0303,2019-08-13,city.hyderabad,Telangana: Jangaon cops bust ganja peddling gang; 6 arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0305,2019-09-10,city.hyderabad,6 peddlers arrested at Vanasthalipuram; 130 kg ganja worth Rs 31 lakh seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0308,2019-11-19,city.hyderabad,Ganja; fake diamonds seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0309,2019-11-22,city.hyderabad,Hyderabad: Five held with 500kg of ganja worth Rs 50 lakh,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0310,2019-11-25,city.hyderabad,Two ganja peddlers arrested in Kazipet,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0311,2019-11-26,city.hyderabad,Opium peddler arrested; drugs worth Rs 20 lakh seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0317,2020-01-10,city.hyderabad,Differently-abled man on tricycle peddles awareness on drug abuse,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0319,2020-02-22,city.hyderabad,25kg ganja seized; three peddlers arrested in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0320,2020-02-29,city.hyderabad,Telangana: Three peddlers arrested; 120kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0321,2020-03-02,city.hyderabad,34kg ganja seized; one person held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0322,2020-03-04,city.hyderabad,Huge haul: 450kg ganja seized; 4 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0323,2020-03-06,city.hyderabad,Hyd's 9-year-old anti-drug crusader,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0324,2020-03-10,city.hyderabad,Hyderabad among Telangana's four drug trafficking vulnerable districts,drug_context,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0325,2020-03-16,city.hyderabad,1;500kg ganja seized; 6 persons arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0326,2020-04-14,city.hyderabad,Drug companies seize opportunity to regain global API dominance,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0329,2020-06-22,city.hyderabad,Three peddlers held in Hyderabad; drugs seized,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0330,2020-07-20,city.hyderabad,Two Nigerians held in Hyderabad; 104g cocaine seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0331,2020-08-09,city.hyderabad,Businessman caught with 300g opium in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0332,2020-08-14,city.hyderabad,Auto driver held with ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0336,2020-08-22,city.hyderabad,DRI sleuths seize truck with 1;400kg ganja worth Rs 3.5cr,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0337,2020-08-26,city.hyderabad,Cops seize Rs 1 cr worth ganja; 2 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0340,2020-09-06,city.hyderabad,Seven peddlers held; ganja worth Rs 2.1 crore seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0342,2020-09-08,city.hyderabad,400 kilos of ganja seized in Narsipatnam,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0344,2020-09-12,city.hyderabad,Hyderabad: Task force arrests 2 peddlers; seizes 90g of mephedrone,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0345,2020-09-14,city.hyderabad,Five held; ganja worth Rs 1.5cr seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0346,2020-09-21,city.hyderabad,Hyderabad: Cargo carriers under excise lens for ganja consignments,substance_term,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0349,2020-09-26,city.hyderabad,Cops arrest three; 20kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0350,2020-09-29,city.hyderabad,Hyderabad: 5 peddlers in possession of hashish oil held,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0351,2020-10-05,city.hyderabad,4 peddlers held with 21 kg ganja in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0352,2020-10-06,city.hyderabad,Two peddlers arrested in Hyderabad; 1;000 kg ganja worth over Rs 1 crore seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0353,2020-10-09,city.hyderabad,Brazilian cartel part of Hyderabad cocaine trail,substance_term,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0355,2020-10-24,city.hyderabad,Cops arrest four; seize 10kg ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0357,2020-11-19,city.hyderabad,Drug racket busted; 3 held with MDMA,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0358,2020-11-21,city.hyderabad,Former Facebook employee-turned-drug peddler held for home delivering contraband in Hyderabad,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0359,2020-11-22,city.hyderabad,Task force nabs ganja gang,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0360,2020-11-25,city.hyderabad,Peddler held with cocaine in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0367,2020-12-20,city.hyderabad,Hyderabad: 1kg drug parcel to Australia seized,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0368,2020-12-25,city.hyderabad,3 peddlers arrested; ganja worth Rs 10L seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0370,2020-12-30,city.hyderabad,Three drug peddlers held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0371,2020-12-31,city.hyderabad,DGP: Ganja making its way into state from Andhra-Odisha border,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0372,2021-01-02,city.hyderabad,Drug peddler from Mumbai arrested in Secunderabad,drug_context,narcotics,enforcement,,Secunderabad,false,false,false,rule_suggested_unverified
+T0373,2021-01-04,city.hyderabad,Excise sleuths seize 102kg ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0374,2021-01-04,city.hyderabad,Hyderabad: Seized ganja often destroyed with court permission,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0376,2021-01-10,city.hyderabad,Ganja worth Rs 83 lakh seized in Hyderabad; eight held,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0377,2021-01-14,city.hyderabad,Officials nab five with 320kg ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0378,2021-01-20,city.hyderabad,Two siblings peddling ganja arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0379,2021-02-02,city.hyderabad,630 kg ganja worth Rs 1.2 crore seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0380,2021-02-07,city.hyderabad,Hyderabad: Four peddlers held with 24kg ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0381,2021-02-15,city.hyderabad,Peddler arrested in Hyderabad with 4kg ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0382,2021-02-18,city.hyderabad,Hyderabad: Two drug peddlers arrested from Nampally hotel,drug_context,narcotics,enforcement,,Nampally,false,false,false,rule_suggested_unverified
+T0383,2021-02-21,city.hyderabad,PD Act against man caught with ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0385,2021-02-26,city.hyderabad,Police seize 3 lts of banned Hashish oil,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0386,2021-02-27,city.hyderabad,Cops arrest four inter-state peddlers; 80kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0387,2021-02-27,city.hyderabad,Three held with 16kg cannabis in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0388,2021-03-02,city.hyderabad,Eight peddlers held; ganja seized in Telangana,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0390,2021-03-22,city.hyderabad,Six peddlers held; 500kg ganja seized in Telangana,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0391,2021-03-24,city.hyderabad,Peddler held; 150g cocaine seized in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0392,2021-04-10,city.hyderabad,Disqualify TRS MLAs tainted in drugs case,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0393,2021-04-11,city.hyderabad,Car with ganja catches fire,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0394,2021-04-14,city.hyderabad,2.2 kg ganja worth Rs 3.3 crore seized by Kothagudem cops,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0396,2021-04-26,city.hyderabad,Inter-state ganja racket busted; three held in Telangana,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0397,2021-04-26,city.hyderabad,Telangana: Sleuths bust ganja racket; seize contraband worth Rs 50 lakh,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0398,2021-05-01,city.hyderabad,Drug worth Rs 25L headed for Oz seized in Hyderabad,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0399,2021-05-02,city.hyderabad,50 kilos ganja seized; 2 peddlers arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0401,2021-06-07,city.hyderabad,Hyderabad: Two women held with heroin worth Rs 78 crore,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0402,2021-06-14,city.hyderabad,Telangana: Hotels near RGIA den for drug traffickers?,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0403,2021-06-22,city.hyderabad,Hyderabad: Rs 19.5 crore heroin haul at RGIA; Tanzanian held,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0404,2021-06-24,city.hyderabad,Hyderabad: Drug peddler arrested; 30gm of cocaine seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0405,2021-07-02,city.hyderabad,Yemen national held in Hyderabad; cocaine & MDMA seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0407,2021-07-16,city.hyderabad,SI & his team have seized 14.5k kg ganja since 2020,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0408,2021-07-20,city.hyderabad,Hyderabad: Another woman peddler held with 3.2 kilos heroin at Rajiv Gandhi International Airport,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0409,2021-07-20,city.hyderabad,NCB seizes ganja worth Rs 2 crore on its way from Andhra Pradesh to Kerala,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0411,2021-07-22,city.hyderabad,Telangana: Cops seize 1;005 kg ganja worth Rs 2 crore,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0412,2021-07-23,city.hyderabad,DRI; NCB grappling for clues on flow of narcotics,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0415,2021-08-07,city.hyderabad,Two arrested for ganja possession,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0416,2021-08-09,city.hyderabad,Ganja worth Rs 6.4 lakh seized in Warangal,substance_term,narcotics,enforcement,,Warangal,false,false,false,rule_suggested_unverified
+T0417,2021-08-23,city.hyderabad,Telangana: Confession in ganja case ends in businessman's murder,substance_term,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0418,2021-08-26,city.hyderabad,Enforcement Directorate summons top Tollywood stars in 2017 drug bust case,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0419,2021-08-27,city.hyderabad,Telangana: SIT's Tollywood drugs probe comes under fire,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0421,2021-09-02,city.hyderabad,Drug case: Tollywood star Rakul Preet Singh seeks more time from ED,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0423,2021-09-07,city.hyderabad,Reveal names of leaders in drugs racket,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0424,2021-09-08,city.hyderabad,ED grills drug case key accused Calvin Mascarenhas again,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0425,2021-09-08,city.hyderabad,Student among two held for peddling hashish oil in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0426,2021-09-09,city.hyderabad,Hyderabad: Actor Rana Daggubati grilled by ED in drugs case,drug_context,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0427,2021-09-09,city.hyderabad,Second hashish oil bust in 2 days in Hyderabad; 3 arrested,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0428,2021-09-10,city.hyderabad,Actor Ravi Teja quizzed by ED in Tollywood drug case,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0430,2021-09-22,city.hyderabad,Hyderabad court restrains A Revanth Reddy from linking K T Rama Rao to drug scandal,drug_context,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0431,2021-09-23,city.hyderabad,2 arrested; 200kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0434,2021-10-02,city.hyderabad,Ganja worth Rs 10L seized; four held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0435,2021-10-04,city.hyderabad,Hyderabad: Nigerian held for peddling cocaine,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0438,2021-10-20,city.hyderabad,Ganja peddler from AP nabbed,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0439,2021-10-23,city.hyderabad,32kg ganja bound for Maharashtra seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0440,2021-10-24,city.hyderabad,Drones join drug crackdown; liquid ganja seized at KPHB,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0441,2021-10-24,city.hyderabad,Ganja growers will lose govt sops; warns Telangana CM K Chandrasekhar Rao,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0442,2021-10-24,city.hyderabad,NCB busts 2 major drug syndicates; 6 held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0443,2021-10-24,city.hyderabad,Telangana: 3 persons nabbed; mephedrone worth Rs 2 crore seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0444,2021-10-25,city.hyderabad,Hyderabad: 18 persons held with ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0445,2021-10-26,city.hyderabad,21 arrested for peddling ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0446,2021-10-26,city.hyderabad,Two booked for moving ganja,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0447,2021-10-29,city.hyderabad,72kg of ganja seized in 2 raids in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0448,2021-10-29,city.hyderabad,Andhra Pradesh: Ganja curbs take political battle to a new high; SP refutes allegations,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0449,2021-10-31,city.hyderabad,Hyderabad: 6 held at Secunderabad railway station with 54kg ganja,substance_term,narcotics,enforcement,,Secunderabad,false,false,false,rule_suggested_unverified
+T0450,2021-11-10,city.hyderabad,22kg ganja found on train at Secunderabad railway station,substance_term,unclear,,,Secunderabad,false,false,false,rule_suggested_unverified
+T0451,2021-11-12,city.hyderabad,14kg banned drug bound for Oz seized,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0452,2021-11-12,city.hyderabad,4 held with 462kgof ganja in 2 SUVs,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0453,2021-11-12,city.hyderabad,Hyderabad: BTech; BBA students held for selling MDMA pills,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0455,2021-11-18,city.hyderabad,Two women caught with 120kg ganja,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0459,2021-12-05,city.hyderabad,3 held for selling Hashish oil,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0460,2021-12-13,city.hyderabad,Cops arrest 4 inter-state ganja peddlers; 64 kg dry ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0461,2021-12-16,city.hyderabad,3 narcotics peddlers arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0462,2021-12-16,city.hyderabad,Hyderabad: Three peddlers held; hashish oil seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0463,2021-12-18,city.hyderabad,10 inter-state drug peddlers held; 240 kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0464,2021-12-22,city.hyderabad,Cops seize 405 kg ganja; 3 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0465,2021-12-24,city.hyderabad,Highest haul in T; cops seize 183gm of cocaine,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0467,2022-01-04,city.hyderabad,Hyderabad: Two peddlers held with 10kg ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0468,2022-01-07,city.hyderabad,Hyderabad: Seven drug peddlers held; cocaine & MDMA seized,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0469,2022-01-07,city.hyderabad,Vizag cops nab 4 in ganja smuggling,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0470,2022-01-08,city.hyderabad,Four ganja peddlersfrom Maha arrested,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0471,2022-01-11,city.hyderabad,Gang of four arrested with 294kg ganja sourced from Andhra Pradesh for sale in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0472,2022-01-12,city.hyderabad,Gang of four arrested with 294kg ganja sourced from AP for sale in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0474,2022-01-18,city.hyderabad,5 peddlers held; 214 kg ganja seized in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0478,2022-01-27,city.hyderabad,Form special cell to curb drug trafficking; crime: Telangana CM K Chandrashekar Rao,drug_context,unclear,,,,false,false,false,rule_suggested_unverified
+T0479,2022-01-28,city.hyderabad,Hyderabad: Cocaine racket spread in several metros; says report,substance_term,narcotics,unknown,,Hyderabad,false,false,false,rule_suggested_unverified
+T0480,2022-01-30,city.hyderabad,To fight drugs; Hyderabad pubs told to stop music,drug_context,not_crime,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0482,2022-02-01,city.hyderabad,Telangana HC verdict in drugs case today; 9 accused seek quashing of FIR,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0485,2022-02-03,city.hyderabad,Hyderabad: 8 held for helping Tony peddle drugs,drug_context,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0487,2022-02-05,city.hyderabad,3 more held in drugs case,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0488,2022-02-05,city.hyderabad,Ganja rules in sea of drugs floating in city,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0489,2022-02-06,city.hyderabad,Two arrested; ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0491,2022-02-08,city.hyderabad,5 peddlers held with hashish oil in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0493,2022-02-09,city.hyderabad,Ganja peddling racket busted in Telangana; 7 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0494,2022-02-09,city.hyderabad,Hyderabad police to launch two special narcotics units today,substance_term,unclear,,,Hyderabad,false,false,false,rule_suggested_unverified
+T0495,2022-02-09,city.hyderabad,Telangana: 2 grow ganja; to lose Rythu Bandhu aid,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0497,2022-02-10,city.hyderabad,Hyderabad: Nine arrested for selling ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0500,2022-02-14,city.hyderabad,Four nabbed with ganja; weed oil,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0501,2022-02-14,city.hyderabad,Tollywood drugs case: ED seeks 'missing' audio & video recordings of actors,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0505,2022-02-27,city.hyderabad,4 inter-state drug peddlers arrested,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0506,2022-02-28,city.hyderabad,Darknet sender of LSD still untraceable,substance_term,unclear,,,,false,false,false,rule_suggested_unverified
+T0507,2022-03-02,city.hyderabad,Telangana: 7 inter-state peddlers held; 400kg ganja seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0509,2022-03-03,city.hyderabad,Accused in drug case not student: UoH,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0512,2022-03-11,city.hyderabad,2 drug peddlers; 8 consumers held,drug_context,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0513,2022-03-12,city.hyderabad,Telangana: ED contempt notice to excise official in Tollywood drugs case,drug_context,narcotics,unknown,,,false,false,false,rule_suggested_unverified
+T0515,2022-03-15,city.hyderabad,Telangana: Two gangs of ganja peddlers busted; 200kg drugs seized,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0517,2022-03-20,city.hyderabad,4 held with brown sugar in Hyderabad,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0518,2022-03-20,city.hyderabad,Telangana: Cops bust ganja racket; 3 held,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified
+T0519,2022-03-24,city.hyderabad,Hyderabad: 2 gangs busted; 6 peddlers held with 550kg ganja,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0521,2022-03-26,city.hyderabad,Biggest single seizure of MDMA in Hyderabad; 2 arrested,substance_term,narcotics,enforcement,,Hyderabad,false,false,false,rule_suggested_unverified
+T0522,2022-03-26,city.hyderabad,Peddler; 4 customers held with hashish oil,substance_term,narcotics,enforcement,,,false,false,false,rule_suggested_unverified

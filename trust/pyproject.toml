@@ -1,0 +1,26 @@
+[project]
+name = "sakshyam-trust"
+version = "0.1.0"
+description = "Sakshyam trust layer: extraction, privacy filter, dedup and Alert Passport (Harishram B)"
+requires-python = ">=3.11"
+dependencies = ["anthropic", "fastapi", "httpx"]
+
+[project.optional-dependencies]
+# Only needed where embeddings are computed (the offline batch run), not on the deployed API.
+embed = ["sentence-transformers"]
+
+[project.scripts]
+sakshyam-trust = "sakshyam_trust.cli:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sakshyam_trust"]

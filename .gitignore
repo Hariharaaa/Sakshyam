@@ -1,0 +1,32 @@
+# Secrets: never commit
+.env
+**/.env
+!**/.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+**/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/tsconfig.tsbuildinfo
+frontend/public/maplibre-gl-worker.mjs
+
+# Local data
+*.db
+backend/data/outbox/
+
+# Original share zips (kept locally as backup)
+*.zip
+
+# OS noise
+.DS_Store
+Thumbs.db
+.env.local
+**/.env*.local
+
+# Raw teammate drops (contain .env keys, a Mac .venv and pipeline outputs with headlines). Never commit.
+sakshyam/
+sakshyam_trust_share/
+_ziptest/
